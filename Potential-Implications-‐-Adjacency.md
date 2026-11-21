@@ -1,5 +1,6 @@
-
 ## Proposed Skill Adjacency Scoring Approach
+
+Alex Kastanos
 
 Based on the research conducted so far, one potential approach for implementing skill adjacency within the Skill Bourse Score (SBS) would involve using O\*NET occupational data to measure relationships between skills. The goal would be to identify skills that are closely related to a professional's demonstrated abilities and determine whether they should receive partial credit within the scoring framework.
 
