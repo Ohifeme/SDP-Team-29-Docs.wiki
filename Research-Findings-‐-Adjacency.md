@@ -45,3 +45,11 @@ Another challenge is determining how much credit inferred skills should receive.
 Fairness across occupations is also an important consideration. An approach that works well for technical occupations may not produce equally reliable results for healthcare, education, or other professional fields. Differences in how occupational skills are represented could affect the accuracy of inferred relationships.
 
 Overall, the research suggests that skill adjacency may provide value to the SBS framework, but additional testing is needed to establish reliable thresholds, appropriate credit assignments, and consistent results across occupations.
+
+## References
+
+- National Center for O*NET Development. (n.d.-a). *Data scientists (15-2051.00).* O*NET OnLine. https://www.onetonline.org/link/details/15-2051.00
+
+- National Center for O*NET Development. (n.d.-b). *O*NET database.* O*NET Resource Center. https://www.onetcenter.org/database.html
+
+- National Center for O*NET Development. (n.d.-c). *Software developers (15-1252.00).* O*NET OnLine. https://www.onetonline.org/link/details/15-1252.00
