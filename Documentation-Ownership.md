@@ -1,10 +1,10 @@
 - Emily
 
 - Alex Kastanos - 2306 Words
-- Research Methods: 200 words
-- Research Findings: 618 words
-- Potential Implications: 648 words
-- Broader Impacts: 590 words
-- Future Directions: 250 words
+  - Research Methods: 200 words
+  - Research Findings: 618 words
+  - Potential Implications: 648 words
+  - Broader Impacts: 590 words
+  - Future Directions: 250 words
 
 - Feme
