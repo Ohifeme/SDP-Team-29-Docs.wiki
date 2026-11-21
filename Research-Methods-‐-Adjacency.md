@@ -1,5 +1,7 @@
 # Skill Adjacency Research Methods
 
+Alex Kastanos
+
 The research conducted on skill adjacency focused on examining relationships between professional skills and how these relationships could contribute to the Skill Bourse Score (SBS). The primary objective was to investigate methods for identifying transferable skills without making inaccurate assumptions about an individual's proficiency.
 
 A major component of this research involved exploring O\*NET, the Occupational Information Network maintained by the U.S. Department of Labor. O\*NET provides standardized occupational information, including skill importance and required levels (National Center for O\*NET Development, n.d.-b).
