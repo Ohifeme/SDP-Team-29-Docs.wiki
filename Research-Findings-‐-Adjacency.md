@@ -1,6 +1,9 @@
 
 ## Skill Adjacency
 
+#### Alex Kastanos
+
+
 ### Definition and Purpose of Skill Adjacency
 
 Skill adjacency is one of the five proposed pillars of the Skill Bourse Score (SBS). It refers to relationships between skills that share similar knowledge, requirements, or applications. The purpose of this pillar is to recognize professional capabilities that may extend beyond an individual's explicitly demonstrated skills (Skill Bourse, LLC, n.d.).
