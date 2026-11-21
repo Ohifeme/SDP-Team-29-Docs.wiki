@@ -1,6 +1,6 @@
 ## Environmental and Economic Factors
 
-**Section owner:** Ohifeme Unuigboje
+Ohifeme Unuigboje
 
 ### Environmental factors
 
