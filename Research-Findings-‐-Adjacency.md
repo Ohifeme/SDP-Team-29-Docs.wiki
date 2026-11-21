@@ -1,7 +1,7 @@
 
 ## Skill Adjacency
 
-#### Alex Kastanos
+Alex Kastanos
 
 
 ### Definition and Purpose of Skill Adjacency
