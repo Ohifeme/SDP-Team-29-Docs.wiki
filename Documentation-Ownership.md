@@ -7,4 +7,7 @@
   - Broader Impacts: 590 words
   - Future Directions: 250 words
 
-## - Feme
+## - Feme - 2245 Words
+  - Research Findings: 1799 words
+  - Broader Impacts: 388 words
+  - Future Directions: 58 words
