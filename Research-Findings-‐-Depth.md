@@ -1,0 +1,42 @@
+Depth measures the degree of mastery an individual has demonstrated in a particular skill. Its purpose is to distinguish between individuals who have merely encountered a skill and those who have demonstrated the ability to apply it effectively in professional settings. This distinction is important because traditional measurements of experience, such as years employed or job seniority, do not necessarily indicate proficiency. Research on skills measurement increasingly supports evaluating actual workplace tasks and demonstrated competencies rather than relying exclusively on educational qualifications or employment history (Nedelkoska & Neffke, 2019). Within the SBS, Depth is divided into three proposed subpillars: Frequency, Complexity, and Impact. 
+
+## Frequency
+
+Frequency measures how often an individual demonstrates a particular skill through their professional activities. Repeated application can indicate that a skill is actively maintained and incorporated into an individual's responsibilities. For example, an employee who regularly analyzes financial data demonstrates more consistent application of analytical skills than someone who has only completed an isolated analysis. However, frequency alone does not establish mastery, since repeatedly performing a relatively simple task does not necessarily indicate greater proficiency than occasionally completing a highly demanding task.
+
+A potential measurement foundation is the Occupational Information Network (O*NET). O*NET provides data about occupational skills, knowledge, tasks, and work activities. Its task frequency measurements categorize activities as frequently, occasionally, or rarely performed. Frequently includes activities performed daily, several times per day, or hourly, while occasionally includes activities performed more than once per month but less frequently than daily (National Center for O*NET Development, n.d.). O*NET provides a credible starting point because its established occupational framework allows workplace activities to be classified consistently.
+
+An additional consideration is the difference between frequency and duration. The Bureau of Labor Statistics' Occupational Requirements Survey (ORS) provides a useful reference for measuring how much time workers spend performing particular occupational activities. ORS distinguishes duration categories using the proportion of a workday associated with a requirement, ranging from seldom to constantly (U.S. Bureau of Labor Statistics, 2025).
+Although ORS does not directly measure individual skill proficiency, its methodology demonstrates why the frequency and duration of workplace activities should be considered separately.
+
+This distinction is particularly important for seasonal and project-based employment. For example, an agricultural worker may operate specialized machinery extensively during harvest season but rarely use it throughout the winter. A scoring system based exclusively on recent activity could incorrectly interpret this absence as declining proficiency. SBS should therefore consider the number of demonstrated applications, their distribution over time, and the duration of skill usage relative to the individual's employment schedule. Seasonal patterns should not automatically reduce a score when the absence of activity is explained by the nature of the occupation.
+
+## Complexity
+
+Complexity measures the difficulty and level of responsibility associated with the tasks through which an individual demonstrates a skill. It distinguishes basic applications from advanced problem-solving, independent decision-making, and the ability to manage challenging situations. For example, entering information into a spreadsheet represents a different level of complexity from developing financial models that inform organizational decisions.
+
+A potential methodology is Functional Job Analysis (FJA), a framework historically used by the U.S. Department of Labor to classify occupational responsibilities and develop the Dictionary of Occupational Titles. FJA evaluates work through three dimensions: Data, People, and Things. It can be extended to include up to seven dimensions, but these represent more field-specific qualities and are not universally applicable. Data represents the information and concepts a worker processes; People represents interpersonal interactions and responsibilities; and Things represents physical objects, equipment, and tools involved in the work. Each dimension contains a hierarchy of worker functions representing different levels of responsibility. For example, the Data dimension ranges from comparing information to synthesizing information, while the People dimension progresses from assisting and serving to mentoring and negotiating (U.S. Department of Labor, n.d.).
+
+FJA provides a useful foundation because it recognizes that complexity varies depending on the nature of the work being performed. It also offers a standardized structure that can be applied across different occupations. Research examining occupational complexity has similarly used the Data, People, and Things dimensions to distinguish between different levels of workplace demands (Schooler et al., 2019).
+
+For SBS, this framework could be implemented using Natural Language Processing (NLP) to analyze work-journal entries. The system could extract task descriptions, standardize similar activities, identify the relevant skills, and classify tasks into the three FJA dimensions. It could then assign complexity values based on the hierarchical level of the associated task. For example, an employee who communicates basic information to customers would receive a different complexity classification from someone who negotiates contracts or coordinates complex discussions between multiple stakeholders.
+
+## Impact
+
+Impact measures the significance of an individual's application of a skill and the outcomes associated with their work. While Frequency evaluates how often a skill is used and Complexity evaluates the difficulty of the task, Impact attempts to capture the value produced through that application. For example, two employees may demonstrate project management skills with similar frequency and complexity, but one may manage a small internal project while another coordinates a project affecting an entire organization.
+
+The primary challenge is determining what impact should represent and how it can be measured consistently. Evaluating only financial outcomes could disadvantage employees whose work generates social, organizational, or indirect value. Teachers, healthcare workers, and nonprofit professionals may produce substantial benefits without directly generating revenue. Additionally, the outcomes of collaborative projects are difficult to attribute to individual employees.
+
+For SBS, impact could incorporate several contextual indicators, including the scale of responsibility, number of stakeholders affected, significance of the outcome, and individual's attributable contribution. NLP could identify reported outcomes in journal entries, while external validation could provide additional confidence in claims about an individual's contribution. However, impact should not be finalized until Skill Bourse establishes a consistent methodology that works across different occupations. It should also avoid rewarding employees simply because they work for larger organizations with greater resources.
+
+**Depth research conclusion:** Frequency and Complexity are defensible complementary components of Depth, provided they are measured using individual evidence rather than occupational averages alone. Impact has potential value but requires further methodological development. 
+
+# References
+
+National Center for ONET Development. (n.d.). ONET OnLine: Scales, ratings, and standardized scores. https://www.onetonline.org/help/online/scales
+
+Schooler, C., Mulatu, M. S., & Oates, G. (2019). Complexity of primary lifetime occupation and cognitive processing. Journal of Aging and Health. https://pmc.ncbi.nlm.nih.gov/articles/PMC6712086/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6712086
+
+U.S. Bureau of Labor Statistics. (2025). Occupational Requirements Survey: Calculation. https://www.bls.gov/opub/hom/ors/calculation.htm
+
+U.S. Department of Labor. (n.d.). Dictionary of Occupational Titles: Appendix B—Definitions of worker functions. https://www.dol.gov/agencies/oalj/PUBLIC/DOT/REFERENCES/DOTAPPB
