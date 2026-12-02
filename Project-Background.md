@@ -5,7 +5,7 @@ Skill Bourse aims to address this problem via its central innovation: the Skill 
 The SBS is intended to accomplish this through two complementary sources of information: a resume and an AI-guided work journal. During onboarding, a resume establishes an initial baseline by identifying previous employment, responsibilities, skills, and professional experience. However, resumes are static documents and limited by what an individual can remember. To address this, Skill Bourse incorporates a work journal in which users describe their professional activities in natural language. An AI system can analyze these entries, identify the skills being exercised, extract relevant information, and calculate, according to the SBS framework, the person’s SBS for each demonstrated skill. As additional entries accumulate, the system can refine the individual's initial score using more detailed evidence of actual workplace activities. 
 The proposed SBS framework encompasses five scoring pillars:
 
-Depth: How extensively and effectively an individual has demonstrated a particular skill, measured by the frequency, complexity, and impact of their experiences.
+* **Depth:** How extensively and effectively an individual has demonstrated a particular skill, measured by the frequency, complexity, and impact of their experiences.
 * **Breadth:** The diversity of demonstrated capabilities across different skill families.
 * **Recency:** How recently skills have been practiced.
 * **External Validation:** A confidence multiplier applied when a skill claim is independently verified.
