@@ -19,7 +19,7 @@ For example, an individual with experience operating one type of equipment may p
 
 This issue relates directly to the adjacency pillar of the SBS framework. Although recognizing transferable skills can be beneficial, the system should avoid suggesting that related skills are equivalent. Assigning excessive credit to inferred skills could create inaccurate expectations about an individual's capabilities.
 
-A potential safeguard would be to limit the influence of inferred skills in safety-critical occupations and require stronger evidence before treating those capabilities as demonstrated. Further research would be necessary to determine how these safeguards could be applied consistently. This approach is consistent with the National Institute of Standards and Technology's recommendations that AI risk management should consider the context and severity of potential safety risks (Tabassi, 2023).
+A proposed safeguard would be to limit the influence of inferred skills in safety-critical occupations and require stronger evidence before treating those capabilities as demonstrated. These safeguards have not yet been implemented and remain considerations for future development of the SBS framework. Further research would be necessary to determine how these safeguards could be applied consistently. This approach is consistent with the National Institute of Standards and Technology's recommendations that AI risk management should consider the context and severity of potential safety risks (Tabassi, 2023).
 
 ### Public Welfare
 
@@ -29,7 +29,7 @@ By recognizing demonstrated and potentially transferable skills, the SBS framewo
 
 This could potentially support career mobility and help individuals identify opportunities for professional development. However, these benefits depend on the accuracy and fairness of the scoring system. The U.S. Equal Employment Opportunity Commission also emphasizes that employment selection procedures must comply with anti-discrimination laws, reinforcing the importance of evaluating how skill assessments could affect different groups of applicants (U.S. Equal Employment Opportunity Commission, 2007).
 
-Overall, Skill Bourse has the potential to improve how professional capabilities are recognized, but its broader impacts depend on responsible implementation. Maintaining a clear distinction between demonstrated and inferred skills will be important for protecting public health, supporting public safety, and promoting public welfare.
+Overall, Skill Bourse has the potential to improve how professional capabilities are recognized, but its broader impacts depend on responsible implementation. The safeguards discussed throughout this section represent recommendations for future development rather than currently implemented features. Maintaining a clear distinction between demonstrated and inferred skills will be important for protecting public health, supporting public safety, and promoting public welfare.
 
 ## References
 
