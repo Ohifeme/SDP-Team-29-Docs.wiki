@@ -1,37 +1,10 @@
-<html><head></head><body><p><strong>Page owner:</strong> Ohifeme Unuigboje</p>
-<p>This page covers two of the five Skill Bourse Score (SBS) pillars: <strong>Recency</strong> and <strong>External Validation</strong>. For each pillar, it explains why the pillar matters, what the research says, how we recommend scoring it, and what risks remain. Both pillars are worth keeping, but both needed changes from their original definitions.</p>
-
-Pillar | Original idea | Our recommendation
--- | -- | --
-Recency | A separate pillar measuring how recently a skill was used | Make it a sub-pillar of Depth that reduces each skill's points over time, at a rate that depends on the type of skill
-External Validation | Credit for proof from other people | A work log whose entries are confirmed by coworkers or contractors, with two tiers: verified and self-reported
-
-
-<h2>Open questions for next year</h2>
-<ul>
-<li>Should the SBS measure what someone <strong>can</strong> do or what they are doing <strong>right now</strong>? The answer decides how high the Recency minimums should be.</li>
-<li>What real data (hiring results, performance ratings, assessment scores) can be used to set the half-lives, minimums and point values?</li>
-<li>How should Skill Bourse confirm that a verifier really worked with the person?</li>
-</ul>
-<h2>Sources</h2>
-<ul>
-<li>Arthur, W., Jr., Bennett, W., Jr., Stanush, P. L., &amp; McNelly, T. L. (1998). Factors that influence skill decay and retention. <em>Human Performance, 11</em>(1), 57–101.</li>
-<li>Bahrick, H. P. (1984). Semantic memory content in permastore. <em>Journal of Experimental Psychology: General, 113</em>(1), 1–29.</li>
-<li>Conway, M. A., Cohen, G., &amp; Stanhope, N. (1991). On the very long-term retention of knowledge acquired through formal education. <em>Journal of Experimental Psychology: General, 120</em>(4), 395–409.</li>
-<li>Deming, D. J., &amp; Noray, K. (2020). Earnings dynamics, changing job skills, and STEM careers. <em>Quarterly Journal of Economics, 135</em>(4), 1965–2005.</li>
-<li>Hunt, M. A. (2017). Assessing the accuracy of neurological surgery resident case logs at a single institution. <em>Surgical Neurology International.</em></li>
-<li>Lightcast. (n.d.). <em>The speed of skill change</em> (industry report).</li>
-<li>Scullen, S. E., Mount, M. K., &amp; Goff, M. (2000). Understanding the latent structure of job performance ratings. <em>Journal of Applied Psychology, 85</em>(6), 956–970.</li>
-<li>Viswesvaran, C., Ones, D. S., &amp; Schmidt, F. L. (1996). Comparative analysis of the reliability of job performance ratings. <em>Journal of Applied Psychology, 81</em>(5), 557–574.</li>
-<li>Weisshaar, K. (2018). From opt out to blocked out. <em>American Sociological Review, 83</em>(1), 34–60.</li>
-<li>Zell, E., &amp; Krizan, Z. (2014). Do people have insight into their abilities? A metasynthesis. <em>Perspectives on Psychological Science, 9</em>(2), 111–125.</li>
-</ul></body></html>**Page owner:** Ohifeme Unuigboje
+**Page owner:** Ohifeme Unuigboje
 
 This page covers two of the five Skill Bourse Score (SBS) pillars: **Recency** and **External Validation**. For each pillar, it explains why the pillar matters, what the research says, how we recommend scoring it, and what risks remain. Both pillars are worth keeping, but both needed changes from their original definitions.
 
 | Pillar | Original idea | Our recommendation |
 | --- | --- | --- |
-| Recency | A separate pillar measuring how recently a skill was used | Make it a **sub-pillar of Depth** that reduces each skill's points over time, at a rate that depends on the type of skill |
+| Recency | A separate pillar measuring how recently a skill was used | Make it a **function of Depth** that reduces each skill's Depth points over time, at a rate that depends on the type of skill |
 | External Validation | Credit for proof from other people | A **work log** whose entries are confirmed by coworkers or contractors, with two tiers: verified and self-reported |
 
 ## Recency
@@ -44,14 +17,14 @@ Recency measures how recently a person has used or demonstrated a skill. The ide
 
 Recency matters for two different reasons:
 
-- **People get rusty.** A meta-analysis of skill retention studies found almost no skill loss right after training, but a large loss after more than a year without use ([[Arthur et al., 1998](https://doi.org/10.1207/s15327043hup1101_3)](https://doi.org/10.1207/s15327043hup1101_3)). Thinking-based tasks faded faster than physical ones.
-- **Skills go out of date.** Lightcast, a labor-market data company, found that about a third of the skills in the average US job changed between 2021 and 2024 ([[Lightcast](https://lightcast.io/resources/research/speed-of-skill-change)](https://lightcast.io/resources/research/speed-of-skill-change)). Economists have also found that the earnings advantage of technology-heavy degrees fades quickly because the skills those jobs need keep changing ([[Deming & Noray, 2020](https://doi.org/10.1093/qje/qjaa021)](https://doi.org/10.1093/qje/qjaa021)).
+- **People get rusty.** A meta-analysis of skill retention studies found almost no skill loss right after training, but a large loss after more than a year without use ([Arthur et al., 1998](https://doi.org/10.1207/s15327043hup1101_3)). Thinking-based tasks faded faster than physical ones.
+- **Skills go out of date.** Lightcast, a labor-market data company, found that about a third of the skills in the average US job changed between 2021 and 2024 ([Lightcast](https://lightcast.io/resources/research/speed-of-skill-change)). Economists have also found that the earnings advantage of technology-heavy degrees fades quickly because the skills those jobs need keep changing ([Deming & Noray, 2020](https://doi.org/10.1093/qje/qjaa021)).
 
-At the same time, things learned well tend to last. People who studied Spanish seriously in school still remembered much of it decades later, after an initial drop in the first few years ([[Bahrick, 1984](https://pubmed.ncbi.nlm.nih.gov/6242406/)](https://pubmed.ncbi.nlm.nih.gov/6242406/)). A similar pattern appeared for university course knowledge over twelve years ([[Conway et al., 1991](https://users.cs.northwestern.edu/~paritosh/papers/KIP/ConwayLongTermRetention.pdf)](https://users.cs.northwestern.edu/~paritosh/papers/KIP/ConwayLongTermRetention.pdf)). This is why experts should lose points more slowly than beginners.
+At the same time, things learned well tend to last. People who studied Spanish seriously in school still remembered much of it decades later, after an initial drop in the first few years ([Bahrick, 1984](https://pubmed.ncbi.nlm.nih.gov/6242406/)). A similar pattern appeared for university course knowledge over twelve years ([Conway et al., 1991](https://users.cs.northwestern.edu/~paritosh/papers/KIP/ConwayLongTermRetention.pdf)). This is why experts should lose points more slowly than beginners.
 
-### Why Recency should be a sub-pillar of Depth
+### Why Recency is a function of Depth
 
-Recency is not a separate quality a person has. It describes how fresh the evidence behind a skill is, so it works best as an adjustment to the Depth pillar rather than as a pillar of its own. Depth protects against people getting rusty, but it does not protect against a skill going out of date. Deep expertise in a tool that employers no longer use is still dated.
+Recency is not a separate quality a person has. It describes how fresh the evidence behind a skill is, so it works best as a function applied to Depth rather than as a pillar of its own: each skill's Depth points shrink the longer the skill goes unused. Depth protects against people getting rusty, but it does not protect against a skill going out of date. Deep expertise in a tool that employers no longer use is still dated.
 
 We also considered ignoring Recency entirely for anyone whose Depth and External Validation scores pass a set benchmark. We rejected this idea for four reasons:
 
@@ -71,6 +44,8 @@ Think of each skill as starting at 100% of its Depth points. While a skill goes 
 | Fast-changing tools | A specific framework, app or cloud service | About 1–2 years |
 | Stable skills | Statistics, core programming languages, SQL | About 5 years |
 | Lasting skills | Writing, leadership, negotiation | 10 years or more |
+
+These three skill types are our proposal. One way to assign skills to them with data is to use the O\*NET database from the U.S. Department of Labor: its Software Skills file for fast-changing tools, its Knowledge file for stable skills, and its Essential and Transferable Skills files for lasting skills.
 
 **2. How low it can go depends on how skilled the person is.** Every skill has a minimum it never drops below. Experts get a higher minimum than beginners, but the minimum is lower for fast-changing tools, because even an expert's knowledge of an outdated tool is worth less.
 
@@ -96,11 +71,11 @@ The `0.5 ^ (years unused ÷ half-life)` part equals 1 (100%) when the skill was 
 
 The same expert's skill in a fast-changing tool, also unused for six years, drains to about 6% and keeps only its 30% minimum.
 
-**Where the numbers come from.** The half-lives for fast-changing and stable skills are rough estimates worked out from Lightcast's skill-change data. The 10-year half-life for lasting skills and all of the minimums are our own starting guesses. All of these values should be adjusted once Skill Bourse has real data, for example by comparing people's assessment results with how long it has been since they used a skill.
+**Where the numbers come from.** The half-lives for fast-changing and stable skills are rough estimates worked out from Lightcast's skill-change data. The 10-year half-life for lasting skills and all of the minimums are our own starting guesses. All of these values are starting points; see [How these values will be validated](#how-these-values-will-be-validated).
 
 ### Risks
 
-- **Career breaks.** Parents who leave work to care for family already receive fewer callbacks from employers than both unemployed and continuously employed applicants ([[Weisshaar, 2018](https://cpc.unc.edu/resources/publications/bib/10759)](https://cpc.unc.edu/resources/publications/bib/10759)). If Recency were based on gaps in a job history, the SBS would repeat this penalty automatically. Recency should look at when each *skill* was last used, and volunteer work and personal projects should count.
+- **Career breaks.** Parents who leave work to care for family already receive fewer callbacks from employers than both unemployed and continuously employed applicants ([Weisshaar, 2018](https://cpc.unc.edu/resources/publications/bib/10759)). If Recency were based on gaps in a job history, the SBS would repeat this penalty automatically. Recency should look at when each *skill* was last used, and volunteer work and personal projects should count.
 - **Missing dates.** "Last used" dates are often missing or self-reported. The External Validation work log below solves this, because every log entry is dated.
 
 ## External Validation
@@ -111,7 +86,7 @@ External Validation measures whether someone other than the person can confirm t
 
 ### Why it matters
 
-People are not very good at judging their own skills. A review of nearly two dozen meta-analyses, covering more than 330,000 people, found that self-ratings only moderately match actual performance, and they are least accurate for complex tasks ([[Zell & Krizan, 2014](https://www.sciencedaily.com/releases/2014/04/140402095056.htm)](https://www.sciencedaily.com/releases/2014/04/140402095056.htm)). Most professional skills are complex, so a self-reported profile alone is weak evidence.
+People are not very good at judging their own skills. A review of nearly two dozen meta-analyses, covering more than 330,000 people, found that self-ratings only moderately match actual performance, and they are least accurate for complex tasks ([Zell & Krizan, 2014](https://www.sciencedaily.com/releases/2014/04/140402095056.htm)). Most professional skills are complex, so a self-reported profile alone is weak evidence.
 
 ### Sponsor direction: the work log
 
@@ -127,7 +102,7 @@ A coworker, manager or contractor who worked with the person then confirms that 
 
 ### Why confirm instead of rate
 
-When people rate someone's skill, the rating mostly reflects the person giving it. In one large study of managers rated by their bosses, peers and employees, the rater's own tendencies explained about 62% of the differences in ratings, while actual performance explained only about 21% ([[Scullen, Mount & Goff, 2000](https://blog.performyard.com/can-managers-rate-employee-skills-effectively)](https://blog.performyard.com/can-managers-rate-employee-skills-effectively)). Even two supervisors rating the same employee agree only moderately ([[Viswesvaran, Ones & Schmidt, 1996](https://experts.umn.edu/en/publications/comparative-analysis-of-the-reliability-of-job-performance-rating/)](https://experts.umn.edu/en/publications/comparative-analysis-of-the-reliability-of-job-performance-rating/)).
+When people rate someone's skill, the rating mostly reflects the person giving it. In one large study of managers rated by their bosses, peers and employees, the rater's own tendencies explained about 62% of the differences in ratings, while actual performance explained only about 21% ([Scullen, Mount & Goff, 2000](https://blog.performyard.com/can-managers-rate-employee-skills-effectively)). Even two supervisors rating the same employee agree only moderately ([Viswesvaran, Ones & Schmidt, 1996](https://experts.umn.edu/en/publications/comparative-analysis-of-the-reliability-of-job-performance-rating/)).
 
 Confirming a fact, such as "she built this report in March," is much less subjective than judging how good someone is. For that reason, verifiers in our design **confirm what happened; they do not rate quality.**
 
@@ -142,7 +117,7 @@ Confirming a fact, such as "she built this report in March," is much less subjec
 For each skill:
 
 1. Add up the points from that skill's entries.
-2. Reduce each entry's points as it gets older, using the same half-life as the Recency pillar.
+2. Reduce each entry's points as it gets older, using the same half-life as the Recency pillar. Entries use the half-life only: the expertise minimum applies to Depth, because it protects the person's skill, not the age of the evidence.
 3. Self-reported entries can add at most 1.0 point in total, so many unverified entries never outweigh a few verified ones.
 4. The total is capped at 5 points. The skill's External Validation score is that total out of 5.
 
@@ -160,7 +135,15 @@ Months without entries are not counted as zero. Recency already handles time, so
 
 **Why add up instead of average.** We first considered scoring the pillar as a monthly running average. An average ignores how much evidence a person has: someone with one verified entry would average 1.0 and beat someone with three years of verified work plus a few self-reported tasks. Adding up entries, with older ones counting less, rewards a real track record while the cap keeps volume from winning forever.
 
-The point values are starting guesses. The research supports their order, since verified evidence is more trustworthy than self-report, but not their exact size.
+### How these values will be validated
+
+The half-lives, minimums and point values on this page are starting values, not measured results. The research supports their order (for example, verified evidence is more trustworthy than self-report), but not their exact size. We recommend that Skill Bourse test them in three steps once it has users:
+
+1. **Check that scores predict real results.** Give a sample of users hands-on skill assessments, and later collect job-performance or hiring outcomes. Higher scores should go with better results.
+2. **Tune the values.** Try a range of half-lives, minimums and point values, and keep the set that best predicts those outcomes. Then confirm the chosen values on a separate group of users, so they are not fitted to one sample.
+3. **Check fairness.** The score should predict equally well across groups, and it should not screen out groups such as people returning from career breaks at higher rates.
+
+Job-performance ratings are themselves biased by the person giving them (see [Why confirm instead of rate](#why-confirm-instead-of-rate)), so outcomes should combine several measures, such as assessment scores, ratings and promotions.
 
 ### Risks and proposed solutions
 
@@ -169,13 +152,13 @@ The point values are starting guesses. The research supports their order, since 
 | **Trading confirmations.** Coworkers could confirm each other's entries as a favor. | Teammates verifying each other is normal and counts fully. Entries are flagged for review only when trading looks likely: confirmations given in fast bulk batches, entries that never include linked work, or two people who confirm only each other. Bonus confirmations must come from someone outside that pair. Skill Bourse also reviews a small random sample of verified entries by hand. |
 | **Company policies.** Some employers limit what employees can confirm about coworkers. | Offer a minimal confirmation ("worked with this person on [skill] in [month]") with no project details. Longer term, partner with employers so a company can approve verification for its staff in bulk. |
 | **Confidential work.** Entries could reveal an employer's private information. | Use structured entries that ask for the skill, the month and the type of outcome, not client or project details. Add a way to report and remove entries. |
-| **Effort.** If logging or verifying takes more than a minute, people skip it. Surgical residents' logs captured only about 1,750 of the roughly 2,150 procedures found in billing records ([[Hunt, 2017](https://surgicalneurologyint.com/surgicalint-articles/assessing-the-accuracy-of-neurological-surgery-resident-case-logs-at-a-single-institution/)](https://surgicalneurologyint.com/surgicalint-articles/assessing-the-accuracy-of-neurological-surgery-resident-case-logs-at-a-single-institution/)). | Make approval as fast as approving a timecard: one tap from email or phone, with several entries approved at once. Allow 30 days to verify. |
+| **Effort.** If logging or verifying takes more than a minute, people skip it. Surgical residents' logs captured only about 1,750 of the roughly 2,150 procedures found in billing records ([Hunt, 2017](https://surgicalneurologyint.com/surgicalint-articles/assessing-the-accuracy-of-neurological-surgery-resident-case-logs-at-a-single-institution/)). | Make approval as fast as approving a timecard: one tap from email or phone, with several entries approved at once. Allow 30 days to verify. |
 | **No one to verify.** Freelancers, people whose company closed, and people returning from a career break may have no coworker to ask. | Former coworkers can verify with a personal email plus proof that they worked together. Clients can verify freelancers. Linked work with timestamps can count as verified if Skill Bourse can check it, and Skill Bourse assessments can serve as a fallback. |
 
 ## Open questions for next year
 
 - Should the SBS measure what someone **can** do or what they are doing **right now**? The answer decides how high the Recency minimums should be.
-- What real data (hiring results, performance ratings, assessment scores) can be used to set the half-lives, minimums and point values?
+- Which real data can Skill Bourse collect to run the validation steps above?
 - How should Skill Bourse confirm that a verifier really worked with the person?
 
 ## Sources
