@@ -1,3 +1,7 @@
+Emily Natkiel
+
+***
+
 Depth measures the degree of mastery an individual has demonstrated in a particular skill. Its purpose is to distinguish between individuals who have merely encountered a skill and those who have demonstrated the ability to apply it effectively in professional settings. This distinction is important because traditional measurements of experience, such as years employed or job seniority, do not necessarily indicate proficiency. Research on skills measurement increasingly supports evaluating actual workplace tasks and demonstrated competencies rather than relying exclusively on educational qualifications or employment history (Nedelkoska & Neffke, 2019). Within the SBS, Depth is divided into three proposed subpillars: Frequency, Complexity, and Impact.
 
 ## Frequency
