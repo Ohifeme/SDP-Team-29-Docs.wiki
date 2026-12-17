@@ -1,4 +1,8 @@
-## - Emily
+## - Emily Natkiel - 2549 Words
+  - Project Background - 505 words
+  - Research Findings - 1409 words
+  - Broader Impacts - 355 words
+  - Future Directions - 280 words
 
 ## - Alex Kastanos - 3146 Words
   - Research Methods: 668 words
