@@ -53,11 +53,11 @@ One possible approach would be to assign reduced or provisional credit to inferr
 
 Several challenges were identified when considering how skill adjacency could contribute to the SBS framework.
 
-One challenge involves establishing an appropriate threshold for identifying adjacent skills. A threshold that is too low could result in unrelated skills receiving credit, while an overly restrictive threshold could exclude legitimate transferable capabilities.
+One challenge involves establishing an appropriate threshold for identifying adjacent skills. A threshold that is too low could result in unrelated skills receiving credit, while an overly restrictive threshold could exclude legitimate transferable capabilities. To address this challenge, future research could evaluate multiple threshold values and compare the resulting skill relationships against established occupational requirements and expert judgments. This would help determine whether the selected threshold identifies reasonable skill relationships.
 
-Another challenge is determining how much credit inferred skills should receive. Without a validated scoring method, assigning numerical values to skill relationships could produce misleading results.
+Another challenge is determining how much credit inferred skills should receive. Without a validated scoring method, assigning numerical values to skill relationships could produce misleading results. One approach to addressing this concern is to assign reduced or provisional credit to inferred skills while maintaining a clear distinction between inferred and demonstrated capabilities. Additional evidence from resumes or AI-guided work journals could be used to validate inferred skills before assigning greater credit.
 
-Fairness across occupations is also an important consideration. An approach that works well for technical occupations may not produce equally reliable results for healthcare, education, or other professional fields. Differences in how occupational skills are represented could affect the accuracy of inferred relationships.
+Fairness across occupations is also an important consideration. An approach that works well for technical occupations may not produce equally reliable results for healthcare, education, or other professional fields. Differences in how occupational skills are represented could affect the accuracy of inferred relationships. To address this limitation, future testing should include occupations from multiple industries and examine whether the proposed methodology produces disproportionately high or low inferred skill scores for particular professional fields. These findings could help identify necessary adjustments to the scoring methodology.
 
 Overall, the research suggests that skill adjacency may provide value to the SBS framework, but additional testing is needed to establish reliable thresholds, appropriate credit assignments, and consistent results across occupations.
 
