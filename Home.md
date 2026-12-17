@@ -6,11 +6,11 @@ Team 29 worked with **Skill Bourse, LLC** to evaluate the **Skill Bourse Score (
 
 | Pillar | What it measures | Page |
 | --- | --- | --- |
-| Depth | How advanced a person is in a skill | [[Research Findings - Depth]] |
-| Breadth | How wide a person's range of skills is | [[Research Findings - Breadth]] |
+| Depth | How advanced a person is in a skill | [Depth](https://github.com/Ohifeme/SDP-Team-29-Docs/wiki/Research-Findings-%E2%80%90-Depth) |
+| Breadth | How wide a person's range of skills is | [Breadth](https://github.com/Ohifeme/SDP-Team-29-Docs/wiki/Research-Findings-%E2%80%90-Breadth) |
 | Recency | How recently a skill was used (applied as a function of Depth) | [[Research Findings Recency and External Validation]] |
 | External Validation | Whether others can confirm a skill, through a verified work log | [[Research Findings Recency and External Validation]] |
-| Adjacency | Related skills a person could likely pick up | [[Research Findings - Adjacency]] |
+| Adjacency | Related skills a person could likely pick up | [Adjacency](https://github.com/Ohifeme/SDP-Team-29-Docs/wiki/Research-Methods-%E2%80%90-Adjacency) |
 
 ### Where to start
 
