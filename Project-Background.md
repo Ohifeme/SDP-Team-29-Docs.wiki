@@ -1,3 +1,7 @@
+Emily Natkiel
+
+***
+
 The hiring process has traditionally relied on resumes as one method to assess the capabilities of candidates. Although they provide useful information about an individual's background, they do not necessarily reflect their actual capabilities. Two individuals with identical job titles and similar years of experience may possess significantly different skill sets, while someone without a traditional educational background may have developed advanced professional abilities through practical work experience. Consequently, employers can overlook qualified candidates whose capabilities are not adequately represented by conventional hiring criteria. At the same time, job seekers often struggle to communicate the skills they have developed throughout their careers.
 
 Skill Bourse aims to address this problem via the Skill Bourse Score (SBS). The SBS is a multidimensional measurement designed to represent an individual's demonstrated professional capabilities accurately and comprehensively, such that job seekers can have their skills be better represented and employers can better understand and evaluate candidates.
