@@ -13,4 +13,22 @@ The proposed scoring approach will also need to be evaluated across a wider rang
 
 Finally, future research could investigate how skill adjacency might support job matching. By comparing an individual's demonstrated and inferred skills against occupational requirements, the framework could potentially identify additional career opportunities. However, inferred skills should receive reduced or provisional consideration to avoid suggesting qualifications that have not been demonstrated.
 
+### Proposed Adjacency Research Timeline
+
+```mermaid
+flowchart TD
+    A["Phase 1: Develop Preliminary Scoring Formula
+    Explore O*NET skill importance and required levels"]
+    B["Phase 2: Establish Scoring Criteria
+    Determine thresholds and inferred skill credit"]
+    C["Phase 3: Evaluate and Refine
+    Test across occupations for consistency and fairness"]
+    D["Phase 4: Explore Job Matching
+    Investigate potential career recommendations"]
+
+    A --> B --> C --> D
+```
+
+*Figure: Proposed sequence of future skill adjacency research.*
+
 Overall, the next phase of research will focus on developing, testing, and refining the proposed adjacency methodology to determine whether it can contribute accurately and fairly to the Skill Bourse Score.
