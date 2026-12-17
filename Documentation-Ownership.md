@@ -3,7 +3,7 @@
 ## - Alex Kastanos - 2306 Words
   - Research Methods: 668 words
   - Research Findings: 838 words
-  - Potential Implications: 648 words
+  - Potential Implications: 770 words
   - Broader Impacts: 590 words
   - Future Directions: 250 words
 
