@@ -1,3 +1,7 @@
+Emily Natkiel
+
+***
+
 Moving forward, I plan to focus research on strengthening the foundational frameworks used by the Skill Bourse project, improving the data infrastructure supporting its calculations, and exploring opportunities to expand the platform's evaluation model through additional pillars.
 
 One important area of future research is investigating alternative options for the taxonomy foundations used to classify and evaluate professional skills. Although O*NET currently serves as a primary resource for identifying occupational skills, transferable skills, and expected skill frequencies, it is important to determine whether other taxonomies or occupational frameworks could provide more comprehensive or relevant classifications. Future research should compare available resources based on their coverage of industries, level of detail, organization, and ability to be utilized by Skill Bourse (e.g. licensing). 
