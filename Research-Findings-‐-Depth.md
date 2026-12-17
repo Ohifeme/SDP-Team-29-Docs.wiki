@@ -1,15 +1,18 @@
-Depth measures the degree of mastery an individual has demonstrated in a particular skill. Its purpose is to distinguish between individuals who have merely encountered a skill and those who have demonstrated the ability to apply it effectively in professional settings. This distinction is important because traditional measurements of experience, such as years employed or job seniority, do not necessarily indicate proficiency. Research on skills measurement increasingly supports evaluating actual workplace tasks and demonstrated competencies rather than relying exclusively on educational qualifications or employment history (Nedelkoska & Neffke, 2019). Within the SBS, Depth is divided into three proposed subpillars: Frequency, Complexity, and Impact. 
+Depth measures the degree of mastery an individual has demonstrated in a particular skill. Its purpose is to distinguish between individuals who have merely encountered a skill and those who have demonstrated the ability to apply it effectively in professional settings. This distinction is important because traditional measurements of experience, such as years employed or job seniority, do not necessarily indicate proficiency. Research on skills measurement increasingly supports evaluating actual workplace tasks and demonstrated competencies rather than relying exclusively on educational qualifications or employment history (Nedelkoska & Neffke, 2019). Within the SBS, Depth is divided into three proposed subpillars: Frequency, Complexity, and Impact.
 
 ## Frequency
 
-Frequency measures how often an individual demonstrates a particular skill through their professional activities. Repeated application can indicate that a skill is actively maintained and incorporated into an individual's responsibilities. For example, an employee who regularly analyzes financial data demonstrates more consistent application of analytical skills than someone who has only completed an isolated analysis. However, frequency alone does not establish mastery, since repeatedly performing a relatively simple task does not necessarily indicate greater proficiency than occasionally completing a highly demanding task.
+Frequency measures how often an individual demonstrates a particular skill through their professional activities. The research identifies the Occupational Information Network (O*NET) as an important resource for determining how frequently specific skills are typically required within an industry or occupation. O*NET provides data about occupational skills, knowledge, tasks, and work activities. Its task frequency measurements categorize activities as frequently (daily, several times per day, or hourly), occasionally (more than once per month but less frequently than daily), and rarely (more or less than once a year) (National Center for ONET Development, n.d.). By referencing O*NET's frequency classifications, skills can be categorized as frequently, occasionally, or rarely required. The individual's demonstrated frequency is then compared with the expected frequency for that skill. 
 
-A potential measurement foundation is the Occupational Information Network (O*NET). O*NET provides data about occupational skills, knowledge, tasks, and work activities. Its task frequency measurements categorize activities as frequently, occasionally, or rarely performed. Frequently includes activities performed daily, several times per day, or hourly, while occasionally includes activities performed more than once per month but less frequently than daily (National Center for O*NET Development, n.d.). O*NET provides a credible starting point because its established occupational framework allows workplace activities to be classified consistently.
+**Table 1**
+_Proposed Frequency Scoring Matrix_
+| Demonstrated Frequency \ Expected Frequency | Frequently | Occasionally | Rarely |
+|:--------------------------------------------|:----------:|:------------:|:------:|
+| **Frequently**                              | 3          | 2            | 1      |
+| **Occasionally**                            | 2          | 3            | 2      |
+| **Rarely**                                  | 1          | 2            | 3      |
 
-An additional consideration is the difference between frequency and duration. The Bureau of Labor Statistics' Occupational Requirements Survey (ORS) provides a useful reference for measuring how much time workers spend performing particular occupational activities. ORS distinguishes duration categories using the proportion of a workday associated with a requirement, ranging from seldom to constantly (U.S. Bureau of Labor Statistics, 2025).
-Although ORS does not directly measure individual skill proficiency, its methodology demonstrates why the frequency and duration of workplace activities should be considered separately.
-
-This distinction is particularly important for seasonal and project-based employment. For example, an agricultural worker may operate specialized machinery extensively during harvest season but rarely use it throughout the winter. A scoring system based exclusively on recent activity could incorrectly interpret this absence as declining proficiency. SBS should therefore consider the number of demonstrated applications, their distribution over time, and the duration of skill usage relative to the individual's employment schedule. Seasonal patterns should not automatically reduce a score when the absence of activity is explained by the nature of the occupation.
+The scoring matrix shown in Figure 1 is used to measure how closely the individual's experience aligns with industry expectations. The scoring matrix awards three points when the demonstrated frequency matches the expected frequency, two points when the classifications differ by one level, and one point when they differ by two levels. This approach provides a standardized way to evaluate how consistently someone exercises a skill relative to what is generally expected in their field. It also helps distinguish between someone who has occasional exposure to a skill and someone who regularly applies it as part of their professional responsibilities.
 
 ## Complexity
 
@@ -19,24 +22,31 @@ A potential methodology is Functional Job Analysis (FJA), a framework historical
 
 FJA provides a useful foundation because it recognizes that complexity varies depending on the nature of the work being performed. It also offers a standardized structure that can be applied across different occupations. Research examining occupational complexity has similarly used the Data, People, and Things dimensions to distinguish between different levels of workplace demands (Schooler et al., 2019).
 
-For SBS, this framework could be implemented using Natural Language Processing (NLP) to analyze work-journal entries. The system could extract task descriptions, standardize similar activities, identify the relevant skills, and classify tasks into the three FJA dimensions. It could then assign complexity values based on the hierarchical level of the associated task. For example, an employee who communicates basic information to customers would receive a different complexity classification from someone who negotiates contracts or coordinates complex discussions between multiple stakeholders.
+For the SBS, this framework could be implemented using Natural Language Processing (NLP) to analyze work-journal entries. The system could extract task descriptions, standardize similar activities, identify the relevant skills, and classify tasks into the three FJA dimensions. It could then assign complexity values based on the hierarchical level of the associated task. For example, an employee who communicates basic information to customers would receive a different complexity classification from someone who negotiates contracts or coordinates complex discussions between multiple stakeholders.
 
 ## Impact
 
-Impact measures the significance of an individual's application of a skill and the outcomes associated with their work. While Frequency evaluates how often a skill is used and Complexity evaluates the difficulty of the task, Impact attempts to capture the value produced through that application. For example, two employees may demonstrate project management skills with similar frequency and complexity, but one may manage a small internal project while another coordinates a project affecting an entire organization.
+The third component, impact, focuses on how an individual's professional experiences have contributed to the development of their skills. For this measurement, the project references the Dreyfus Model of Skill Acquisition, which identifies five stages of proficiency: novice, advanced beginner, competent, proficient, and expert. 
 
-The primary challenge is determining what impact should represent and how it can be measured consistently. Evaluating only financial outcomes could disadvantage employees whose work generates social, organizational, or indirect value. Teachers, healthcare workers, and nonprofit professionals may produce substantial benefits without directly generating revenue. Additionally, the outcomes of collaborative projects are difficult to attribute to individual employees.
+**Table 2**
+_Dreyfus Model of Skill Acquisition Stages_
+| Component | Novice | Advanced Beginner | Competent | Proficient | Expert |
+|---|---|---|---|---|---|
+| **Components** | Context free | Context free and situational | Context free and situational | Context free and situational | Context free and situational |
+| **Perspective** | None | None | Chosen | Experienced | Experienced |
+| **Commitment** | Detached | Detached | Detached understanding and deciding; involved outcome | Involved understanding; detached deciding | Involved |
+| **Decision** | Analytic | Analytic | Analytic | Analytic | Intuitive |
 
-For SBS, impact could incorporate several contextual indicators, including the scale of responsibility, number of stakeholders affected, significance of the outcome, and individual's attributable contribution. NLP could identify reported outcomes in journal entries, while external validation could provide additional confidence in claims about an individual's contribution. However, impact should not be finalized until Skill Bourse establishes a consistent methodology that works across different occupations. It should also avoid rewarding employees simply because they work for larger organizations with greater resources.
+Note. From Dreyfus Five-Stage Model of Adult Skills Acquisition Applied to Engineering Lifelong Learning. by Honken, N. 2013, www.researchgate.net/publication/344533884
 
-**Depth research conclusion:** Frequency and Complexity are defensible complementary components of Depth, provided they are measured using individual evidence rather than occupational averages alone. Impact has potential value but requires further methodological development. 
+The research emphasizes that an individual must satisfy all the requirements associated with a particular level before progressing to the next stage. For example, someone may demonstrate strong decision-making abilities but may not yet meet the requirements for perspective or commitment at the same proficiency level. In that situation, they would not qualify for advancement. This approach provides a more comprehensive evaluation of professional development because it considers how individuals understand situations, take responsibility, and make decisions when applying their skills. The Dreyfus model therefore helps distinguish between individuals who simply have experience performing a task and those who have developed the judgment and independence necessary to demonstrate advanced proficiency.
 
 # References
+Honken, N. (2013). Dreyfus Five-Stage Model of Adult Skills Acquisition Applied to Engineering
+Lifelong Learning. https://www.researchgate.net/publication/344533884
 
 National Center for ONET Development. (n.d.). ONET OnLine: Scales, ratings, and standardized scores. https://www.onetonline.org/help/online/scales
 
-Schooler, C., Mulatu, M. S., & Oates, G. (2019). Complexity of primary lifetime occupation and cognitive processing. Journal of Aging and Health. https://pmc.ncbi.nlm.nih.gov/articles/PMC6712086/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6712086
-
-U.S. Bureau of Labor Statistics. (2025). Occupational Requirements Survey: Calculation. https://www.bls.gov/opub/hom/ors/calculation.htm
+Schooler, C., Mulatu, M. S., & Oates, G. (2019). Complexity of primary lifetime occupation and cognitive processing. Journal of Aging and Health. https://pmc.ncbi.nlm.nih.gov/articles/PMC6712086/
 
 U.S. Department of Labor. (n.d.). Dictionary of Occupational Titles: Appendix B—Definitions of worker functions. https://www.dol.gov/agencies/oalj/PUBLIC/DOT/REFERENCES/DOTAPPB
