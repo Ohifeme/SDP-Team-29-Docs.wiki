@@ -2,7 +2,7 @@
 
 Alex Kastanos
 
-Based on the research conducted so far, one potential approach for implementing skill adjacency within the Skill Bourse Score (SBS) would involve using O\*NET occupational data to measure relationships between skills. The goal would be to identify skills that are closely related to a professional's demonstrated abilities and determine whether they should receive partial credit within the scoring framework.
+Based on the research conducted so far, the proposed approach for implementing skill adjacency within the Skill Bourse Score (SBS) uses O*NET occupational data as the foundation for measuring relationships between skills. The objective is to identify skills that are closely related to a professional's demonstrated abilities and determine whether they should receive partial credit within the scoring framework.
 
 ### Skill Taxonomy Decision Matrix
 
@@ -20,7 +20,7 @@ Based on the research conducted so far, one potential approach for implementing 
 
 ### Measuring Skill Similarity
 
-The first step would involve developing a method for measuring similarity between skills. O\*NET provides information about the importance of skills and the levels required across different occupations (National Center for O\*NET Development, n.d.-b). These measurements could potentially be used to compare occupational skill profiles and identify relationships between skills.
+The first step of the proposed approach is to develop a method for measuring similarity between skills. ONET provides information about the importance of skills and the levels required across different occupations (National Center for ONET Development, n.d.-b). These measurements provide a foundation for comparing occupational skill profiles and identifying potential relationships between skills.
 
 One possible method would involve comparing how frequently certain skills appear together across occupations and examining their importance ratings. Skills that appear across similar occupational profiles could be considered candidates for adjacency. However, this relationship would need additional evaluation because occupational similarities do not necessarily indicate that two skills are interchangeable.
 
@@ -38,9 +38,29 @@ A threshold that is too low could result in unrelated skills receiving credit, w
 
 Once an adjacent relationship has been identified, the next consideration would be determining how much credit the inferred skill should receive.
 
-One proposed approach would involve assigning reduced credit to inferred skills compared to directly demonstrated skills. The amount of credit could depend on the strength of the relationship and the supporting evidence available from the professional's resume or AI-guided work journal.
+The proposed approach assigns reduced credit to inferred skills compared to directly demonstrated skills. The strength of the relationship and the supporting evidence available from the professional's resume or AI-guided work journal are important considerations when determining the appropriate amount of credit.
 
-For example, a professional who has demonstrated proficiency in one technical skill might receive provisional recognition for a closely related skill. However, this recognition should not imply that the individual possesses the same proficiency in both skills.
+#### Illustrative Adjacency Calculation
+
+Consider an individual who has demonstrated programming capabilities and may possess related debugging skills. The following example illustrates how an adjacent skill could receive partial credit.
+
+| Measurement | Illustrative Value |
+|---|---:|
+| Demonstrated programming score | 80/100 |
+| Skill similarity score | 0.80 |
+| Adjacency threshold | 0.70 |
+| Inferred skill credit multiplier | 0.50 |
+| Inferred debugging score | 40/100 |
+
+Since the similarity score of 0.80 exceeds the threshold of 0.70, debugging qualifies for provisional recognition in this example.
+
+**Inferred Skill Score = Demonstrated Skill Score × Credit Multiplier**
+
+**80 × 0.50 = 40**
+
+The individual would receive a provisional debugging score of 40/100 rather than the full demonstrated programming score of 80/100.
+
+All numerical values are hypothetical and are intended solely to illustrate how partial credit could be assigned to inferred skills. The similarity calculation, adjacency threshold, and credit multiplier have not been finalized or validated.
 
 The framework could also distinguish inferred skills from verified skills when presenting results, allowing users and potential employers to understand the confidence associated with each assessment.
 
