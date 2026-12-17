@@ -1,3 +1,5 @@
+Emily Natkiel
+
 ## Global Impacts
 
 The SBS has the potential to improve professional mobility by providing individuals with a portable representation of their capabilities that is not entirely dependent on educational credentials or previous job titles. This could benefit international workers, immigrants, and individuals transitioning between industries by allowing them to demonstrate skills acquired through different professional and educational pathways. The OECD (2026) identifies skills-first approaches as an important way to improve labor market matching and recognize capabilities that traditional hiring practices may overlook. However, expanding internationally would require accounting for differences in occupational standards, labor markets, and professional expectations. The research behind the scoring framework would need to consider international labor markets. A skill considered advanced in one country may have different requirements elsewhere, meaning that a framework initially developed for the US labor market should not automatically be treated as universally applicable.
