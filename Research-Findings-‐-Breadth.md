@@ -1,3 +1,7 @@
+Emily Natkiel
+
+***
+
 Breadth measures the diversity of an individual's demonstrated professional capabilities across different skill families. While Depth evaluates how proficient someone is within a particular skill, Breadth evaluates the range of different skill categories they have demonstrated. This distinction is important because professional versatility can provide information about an individual's ability to contribute across functional areas and adapt to different responsibilities.
 
 Research supports the importance of examining the range of responsibilities individuals perform. Morgeson, Delaney-Klinger, and Hemingway (2005) investigated the relationship between job autonomy, cognitive ability, job-related skills, and role breadth. Their findings indicated that role breadth was positively associated with job performance, suggesting that individuals who perform broader sets of responsibilities may provide additional value within their organizations.
